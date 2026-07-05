@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>meersilka · веб-разработчик — сайты под ключ и автоматизация</title>
+  <meta name="description" content="Фронтенд-разработчик: анимационные wow-сайты (React/Next.js, Three.js, GSAP), функциональные веб-сервисы и продающие бизнес-сайты под ключ. Портфолио и заказ." />
+  <meta name="theme-color" content="#0c0c0e" />
+  <meta property="og:title" content="meersilka · веб-разработчик — портфолио" />
+  <meta property="og:description" content="Анимационные сайты, веб-сервисы и продающие лендинги под ключ." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230c0c0e'/%3E%3Ctext x='16' y='23' font-family='monospace' font-size='18' font-weight='700' fill='%23c7f94b' text-anchor='middle'%3E&lt;/%3E%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+
+<a class="skip-link" href="#raboty">К работам</a>
+
+<!-- ============================== ШАПКА ============================== -->
+<header class="nav" id="top">
+  <div class="wrap nav__inner">
+    <a class="brand" href="#top" aria-label="Наверх">
+      <span class="brand__mark">&lt;/&gt;</span>
+      <span class="brand__name">meersilka<em>веб-разработчик</em></span>
+    </a>
+    <nav class="nav__links" id="navLinks" aria-label="Меню">
+      <a href="#napravleniya">Направления</a>
+      <a href="#raboty">Работы</a>
+      <a href="#o-mne">О себе</a>
+      <a href="#kontakt">Контакты</a>
+    </nav>
+    <div class="nav__actions">
+      <a href="#kontakt" class="btn btn--accent btn--sm">Обсудить проект</a>
+      <button class="burger" id="burger" aria-label="Меню" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ============================== HERO ============================== -->
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow reveal">// фронтенд-разработчик · сайты под ключ + автоматизация</p>
+    <h1 class="hero__title reveal">
+      Делаю сайты, которые<br>
+      <span class="rotator"><span class="rotator__word">продают</span></span>
+    </h1>
+    <p class="hero__lead reveal">От анимационных wow-лендингов до функциональных веб-сервисов и продающих бизнес-сайтов под ключ. Быстро, аккуратно, с заботой о результате клиента.</p>
+    <div class="hero__cta reveal">
+      <a href="#raboty" class="btn btn--accent">Смотреть работы</a>
+      <a href="#kontakt" class="btn btn--ghost">Заказать сайт</a>
+    </div>
+    <ul class="hero__stats reveal">
+      <li><b data-count="7">0</b><span>проектов в портфолио</span></li>
+      <li><b data-count="3">0</b><span>направления сайтов</span></li>
+      <li><b>∞</b><span>внимания к деталям</span></li>
+    </ul>
+  </div>
+  <!-- бегущая строка стека -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>React</span><span>·</span><span>Next.js</span><span>·</span><span>Three.js / R3F</span><span>·</span><span>Framer Motion</span><span>·</span><span>GSAP</span><span>·</span><span>Lenis</span><span>·</span><span>TypeScript</span><span>·</span><span>Tailwind</span><span>·</span><span>HTML / CSS / JS</span><span>·</span><span>Python</span><span>·</span><span>aiogram</span><span>·</span><span>Figma</span><span>·</span>
+      <span>React</span><span>·</span><span>Next.js</span><span>·</span><span>Three.js / R3F</span><span>·</span><span>Framer Motion</span><span>·</span><span>GSAP</span><span>·</span><span>Lenis</span><span>·</span><span>TypeScript</span><span>·</span><span>Tailwind</span><span>·</span><span>HTML / CSS / JS</span><span>·</span><span>Python</span><span>·</span><span>aiogram</span><span>·</span><span>Figma</span><span>·</span>
+    </div>
+  </div>
+</section>
+
+<!-- ========================== НАПРАВЛЕНИЯ (3 стилевые зоны) ========================== -->
+<section class="section--show" id="napravleniya">
+  <div class="wrap">
+    <header class="section__head reveal" style="padding-top:clamp(64px,10vw,120px)">
+      <p class="eyebrow">// направления</p>
+      <h2>Три стиля сайтов — и этот сайт показывает каждый</h2>
+      <p class="section__sub">Каждый блок ниже оформлен в своём стиле, чтобы вы сразу увидели, что я умею. Кликайте — покажу работы.</p>
+    </header>
+  </div>
+
+  <!-- ЗОНА 1 · ВАУ / АНИМАЦИЯ -->
+  <div class="show show--wow reveal">
+    <div class="show__bg" aria-hidden="true"><span class="orb orb-1"></span><span class="orb orb-2"></span><span class="orb orb-3"></span></div>
+    <div class="wrap show__inner">
+      <div class="show__text">
+        <span class="show__label">01 · Анимация / wow</span>
+        <h3 class="show__title kinetic">Эффект, который<br>запоминается</h3>
+        <p>Лендинги с движением, 3D и микровзаимодействиями — React / Next.js, Three.js (R3F), Framer Motion, GSAP, Lenis. Наведи курсор на карточку справа →</p>
+        <button class="btn btn--accent" data-jump="anim">Смотреть wow-работы</button>
+      </div>
+      <div class="tilt" id="tilt">
+        <div class="tilt__card">
+          <span class="tilt__mono">&lt;/&gt; motion.div</span>
+          <b>3D · GSAP · R3F</b>
+          <span class="tilt__glow"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ЗОНА 2 · ФУНКЦИОНАЛЬНЫЕ -->
+  <div class="show show--func reveal">
+    <div class="wrap show__inner">
+      <div class="show__text">
+        <span class="show__label show__label--func">02 · Функциональные</span>
+        <h3 class="show__title">Больше, чем<br>просто сайт</h3>
+        <p>Мультиязычность, каталоги с фильтрами, формы, интеграции, боты, калькуляторы. Вот живой мини-калькулятор проекта — он реально считает →</p>
+        <button class="btn btn--dark" data-jump="func">Смотреть функциональные</button>
+      </div>
+      <div class="calc" id="calc">
+        <div class="calc__head">Прикинуть проект <span>демо · интерактив</span></div>
+        <div class="calc__row">
+          <label>Тип сайта</label>
+          <div class="calc__opts" data-group="type">
+            <button type="button" class="calc__opt is-active" data-val="8000">Лендинг</button>
+            <button type="button" class="calc__opt" data-val="20000">Многостраничный</button>
+            <button type="button" class="calc__opt" data-val="40000">Интернет-магазин</button>
+          </div>
+        </div>
+        <div class="calc__row">
+          <label>Опции</label>
+          <div class="calc__opts" data-group="add">
+            <button type="button" class="calc__opt" data-val="5000">Анимации / 3D</button>
+            <button type="button" class="calc__opt" data-val="6000">Мультиязычность</button>
+            <button type="button" class="calc__opt" data-val="7000">Бот / интеграции</button>
+            <button type="button" class="calc__opt" data-val="4000">Наполнение контентом</button>
+          </div>
+        </div>
+        <div class="calc__out"><span>Ориентировочно от</span><b id="calcTotal">8 000 ₽</b></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ЗОНА 3 · БИЗНЕС (светлый корпоратив) -->
+  <div class="show show--biz reveal">
+    <div class="wrap show__inner show__inner--biz">
+      <div class="show__text">
+        <span class="show__label show__label--biz">03 · Бизнес-сайты</span>
+        <h3 class="show__title">Продающие сайты<br>под ключ</h3>
+        <p>Строгий, «дорогой» корпоративный стиль с фокусом на заявки: услуги, каталог, преимущества, цены, форма. Быстро адаптирую под нишу — от стройки до кафе.</p>
+        <div class="biz__cta">
+          <a href="#kontakt" class="biz__phone">Оставить заявку →</a>
+          <button class="btn btn--biz" data-jump="biz">Смотреть бизнес-работы</button>
+        </div>
+      </div>
+      <div class="biz__services">
+        <div class="biz__card"><b>Услуги</b><span>каталог с ценами</span></div>
+        <div class="biz__card"><b>Заявки</b><span>формы + звонок</span></div>
+        <div class="biz__card"><b>Доверие</b><span>кейсы, отзывы</span></div>
+        <div class="biz__card"><b>Конверсия</b><span>CTA на каждом экране</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== РАБОТЫ ============================== -->
+<section class="section section--works" id="raboty">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="eyebrow">// работы</p>
+      <h2>Портфолио</h2>
+      <p class="section__sub">Живые проекты — кликай «Демо», чтобы открыть сайт, или «Код» для исходников на GitHub.</p>
+    </header>
+
+    <div class="filter reveal" role="group" aria-label="Фильтр работ">
+      <button class="chip is-active" data-filter="all">Все</button>
+      <button class="chip" data-filter="anim">Анимация / wow</button>
+      <button class="chip" data-filter="func">Функциональные</button>
+      <button class="chip" data-filter="biz">Бизнес-сайты</button>
+    </div>
+
+    <div class="works" id="worksGrid">
+
+      <!-- FLAGSHIP -->
+      <article class="work work--wide reveal" data-cat="anim">
+        <div class="work__thumb">
+          <span class="work__ph">ÆTHER One · умные часы</span>
+          <img loading="lazy" alt="ÆTHER One — лендинг умных часов с 3D" src="assets/img/aether.jpg" />
+        </div>
+        <div class="work__meta">
+          <div class="work__top"><span class="work__flag">флагман</span><span class="work__cat">Анимация / wow</span></div>
+          <h3>ÆTHER One — умные часы с 3D</h3>
+          <p class="work__stack">Next.js 16 · React 19 · Three.js (R3F) · 3D-модель часов · postprocessing · Lenis</p>
+          <div class="work__links">
+            <a href="https://aether-rosy-seven.vercel.app" target="_blank" rel="noopener" class="link-demo">Демо ↗</a>
+            <a href="https://github.com/meersilka/aether" target="_blank" rel="noopener" class="link-code">Код</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="work reveal" data-cat="anim">
+        <div class="work__thumb"><span class="work__ph">ЦЕХ 7 · Next.js</span><img loading="lazy" alt="ЦЕХ 7 — Next.js апгрейд" src="https://image.thum.io/get/width/900/crop/560/noanimate/https://ceh7-next.vercel.app" onerror="this.onerror=null;this.src='https://opengraph.githubassets.com/1/meersilka/ceh7-next'" /></div>
+        <div class="work__meta">
+          <div class="work__top"><span class="work__cat">Анимация / wow</span></div>
+          <h3>ЦЕХ 7 — студийный апгрейд лендинга</h3>
+          <p class="work__stack">Next.js 16 · React 19 · Three.js (R3F) · Framer Motion · GSAP · Lenis · Tailwind</p>
+          <div class="work__links"><a href="https://ceh7-next.vercel.app" target="_blank" rel="noopener" class="link-demo">Демо ↗</a><a href="https://github.com/meersilka/ceh7-next" target="_blank" rel="noopener" class="link-code">Код</a></div>
+        </div>
+      </article>
+
+      <article class="work reveal" data-cat="anim">
+        <div class="work__thumb"><span class="work__ph">Noel · кофейня</span><img loading="lazy" alt="Noel — кофейня" src="https://image.thum.io/get/width/900/crop/560/noanimate/https://noel-cafe.vercel.app" onerror="this.onerror=null;this.src='https://opengraph.githubassets.com/1/meersilka/noel-cafe'" /></div>
+        <div class="work__meta">
+          <div class="work__top"><span class="work__cat">Анимация / wow</span></div>
+          <h3>Noel — кофейня в парижском стиле</h3>
+          <p class="work__stack">HTML · CSS · GSAP</p>
+          <div class="work__links"><a href="https://noel-cafe.vercel.app" target="_blank" rel="noopener" class="link-demo">Демо ↗</a><a href="https://github.com/meersilka/noel-cafe" target="_blank" rel="noopener" class="link-code">Код</a></div>
+        </div>
+      </article>
+
+      <article class="work work--wide reveal" data-cat="func">
+        <div class="work__thumb">
+          <span class="work__ph">DAOCAR · авто из Китая</span>
+          <img loading="lazy" alt="DAOCAR — авто из Китая под ключ" src="https://image.thum.io/get/width/1400/crop/820/noanimate/https://daocar.vercel.app" onerror="this.onerror=null;this.src='https://opengraph.githubassets.com/1/meersilka/daocar'" />
+        </div>
+        <div class="work__meta">
+          <div class="work__top"><span class="work__flag">главная</span><span class="work__cat">Функциональный сайт</span></div>
+          <h3>DAOCAR — авто из Китая под ключ</h3>
+          <p class="work__stack">Каталог 41 модель · умные фильтры · калькулятор растаможки · HTML / CSS / JS</p>
+          <div class="work__links"><a href="https://daocar.vercel.app" target="_blank" rel="noopener" class="link-demo">Демо ↗</a><a href="https://github.com/meersilka/daocar" target="_blank" rel="noopener" class="link-code">Код</a></div>
+        </div>
+      </article>
+
+      <article class="work reveal" data-cat="biz">
+        <div class="work__thumb"><span class="work__ph">Кедр · стройка</span><img loading="lazy" alt="Кедр — строительная компания" src="https://image.thum.io/get/width/900/crop/560/noanimate/https://kedr-stroy.vercel.app" onerror="this.onerror=null;this.src='https://opengraph.githubassets.com/1/meersilka/kedr-stroy'" /></div>
+        <div class="work__meta">
+          <div class="work__top"><span class="work__flag">новое</span><span class="work__cat">Бизнес-сайт</span></div>
+          <h3>Кедр — строительная компания</h3>
+          <p class="work__stack">Next.js · React · TypeScript · Tailwind · калькулятор + модалка-галерея</p>
+          <div class="work__links"><a href="https://kedr-stroy.vercel.app" target="_blank" rel="noopener" class="link-demo">Демо ↗</a><a href="https://github.com/meersilka/kedr-stroy" target="_blank" rel="noopener" class="link-code">Код</a></div>
+        </div>
+      </article>
+
+      <article class="work reveal" data-cat="biz">
+        <div class="work__thumb"><span class="work__ph">Антрацит · архбюро</span><img loading="lazy" alt="Антрацит — архитектурное бюро" src="https://image.thum.io/get/width/900/crop/560/noanimate/https://antracit.vercel.app" onerror="this.onerror=null;this.src='https://opengraph.githubassets.com/1/meersilka/antracit'" /></div>
+        <div class="work__meta">
+          <div class="work__top"><span class="work__cat">Бизнес-лендинг</span></div>
+          <h3>Антрацит — архитектурное бюро</h3>
+          <p class="work__stack">brutalism-editorial · HTML · CSS</p>
+          <div class="work__links"><a href="https://antracit.vercel.app" target="_blank" rel="noopener" class="link-demo">Демо ↗</a><a href="https://github.com/meersilka/antracit" target="_blank" rel="noopener" class="link-code">Код</a></div>
+        </div>
+      </article>
+
+      <article class="work reveal" data-cat="func">
+        <div class="work__thumb"><span class="work__ph">Обучение в Китае</span><img loading="lazy" alt="Обучение в Китае" src="https://image.thum.io/get/width/900/crop/560/noanimate/https://study-in-china-roan.vercel.app" onerror="this.onerror=null;this.src='https://opengraph.githubassets.com/1/meersilka/study-in-china'" /></div>
+        <div class="work__meta">
+          <div class="work__top"><span class="work__cat">Функциональный сайт</span></div>
+          <h3>Обучение в Китае — инфосайт агентства</h3>
+          <p class="work__stack">Мультиязычность RU / EN / 中文 · каталог вузов · фильтры</p>
+          <div class="work__links"><a href="https://study-in-china-roan.vercel.app" target="_blank" rel="noopener" class="link-demo">Демо ↗</a><a href="https://github.com/meersilka/study-in-china" target="_blank" rel="noopener" class="link-code">Код</a></div>
+        </div>
+      </article>
+
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================== О СЕБЕ ============================== -->
+<section class="section" id="o-mne">
+  <div class="wrap about">
+    <div class="about__col reveal">
+      <p class="eyebrow">// о себе</p>
+      <h2>Собираю сайты под задачу, а не по шаблону</h2>
+      <p>Я фронтенд-разработчик. Делаю сайты трёх типов — от анимационных лендингов до продающих корпоративных сайтов — и автоматизирую рутину на Python. Беру проект от идеи до запуска: дизайн, вёрстка, деплой, поддержка.</p>
+      <p>Люблю аккуратный код, быструю загрузку и внимание к мелочам. Работаю на результат клиента: сайт должен не просто «быть», а приводить заявки.</p>
+      <div class="about__cta">
+        <a href="#kontakt" class="btn btn--accent">Обсудить проект</a>
+        <a href="https://github.com/meersilka" target="_blank" rel="noopener" class="btn btn--ghost">GitHub</a>
+      </div>
+    </div>
+    <div class="about__col reveal">
+      <div class="stack">
+        <div class="stack__group">
+          <h4>Фронтенд</h4>
+          <ul><li>React</li><li>Next.js</li><li>TypeScript</li><li>Tailwind</li><li>HTML / CSS / JS</li></ul>
+        </div>
+        <div class="stack__group">
+          <h4>Анимация / 3D</h4>
+          <ul><li>Three.js (R3F)</li><li>Framer Motion</li><li>GSAP</li><li>Lenis</li></ul>
+        </div>
+        <div class="stack__group">
+          <h4>Бэкенд / автоматизация</h4>
+          <ul><li>Python</li><li>aiogram</li><li>Google Apps Script</li><li>API-интеграции</li></ul>
+        </div>
+        <div class="stack__group">
+          <h4>Инструменты</h4>
+          <ul><li>Figma</li><li>Git / GitHub</li><li>Vercel</li></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== ПРОЦЕСС ============================== -->
+<section class="section section--alt" id="process">
+  <div class="wrap">
+    <header class="section__head reveal"><p class="eyebrow">// как работаю</p><h2>Путь от заявки до запуска</h2></header>
+    <ol class="steps">
+      <li class="reveal"><span class="steps__n">01</span><h3>Бриф</h3><p>Разбираемся в задаче, нише и цели сайта. Согласуем сроки и бюджет.</p></li>
+      <li class="reveal"><span class="steps__n">02</span><h3>Дизайн / прототип</h3><p>Собираю структуру и визуал, показываю, как будет выглядеть. Правим до «то самое».</p></li>
+      <li class="reveal"><span class="steps__n">03</span><h3>Разработка</h3><p>Верстаю, оживляю анимациями, подключаю формы и интеграции. Проверяю на телефонах.</p></li>
+      <li class="reveal"><span class="steps__n">04</span><h3>Запуск</h3><p>Публикую на хостинг/домен, настраиваю аналитику. Остаюсь на связи для поддержки.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============================== КОНТАКТ ============================== -->
+<section class="section cta" id="kontakt">
+  <div class="wrap cta__inner reveal">
+    <p class="eyebrow">// контакты</p>
+    <h2>Обсудим ваш проект?</h2>
+    <p class="cta__sub">Опишите задачу — предложу решение, сроки и цену. Отвечаю быстро.</p>
+    <div class="cta__buttons">
+      <!-- ЗАМЕНИТЬ ссылки на реальные (Kwork-профиль, Telegram) -->
+      <a href="https://kwork.ru/user/Meersilka_1" target="_blank" rel="noopener" class="btn btn--accent btn--lg">Заказать на Kwork</a>
+      <a href="https://t.me/Meersilka" target="_blank" rel="noopener" class="btn btn--ghost btn--lg">Telegram</a>
+      <a href="mailto:i.meersilka@gmail.com" class="btn btn--ghost btn--lg">Email</a>
+      <a href="https://github.com/meersilka" target="_blank" rel="noopener" class="btn btn--ghost btn--lg">GitHub</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================== ФУТЕР ============================== -->
+<footer class="foot">
+  <div class="wrap foot__inner">
+    <span class="brand"><span class="brand__mark">&lt;/&gt;</span><span class="brand__name">meersilka<em>веб-разработчик</em></span></span>
+    <p class="foot__copy">© <span id="year">2026</span> — сделано с вниманием к деталям. Верстка, анимации, автоматизация.</p>
+    <a href="#top" class="foot__top">Наверх ↑</a>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
